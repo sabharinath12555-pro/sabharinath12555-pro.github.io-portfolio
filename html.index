@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070b14">
+<meta name="description" content="Sabharinath — ECE student, technology enthusiast and aspiring developer from KPRIET, Coimbatore.">
+<title>Sabharinath | ECE Student & Tech Enthusiast</title>
+<style>
+:root{--bg:#070b14;--panel:#0d1422;--panel2:#101b2d;--text:#edf4ff;--muted:#9aa9bf;--blue:#4da3ff;--cyan:#63e6ff;--line:rgba(145,177,220,.16);--shadow:0 22px 70px rgba(0,0,0,.35)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 80% 0%,rgba(31,103,190,.16),transparent 34%),radial-gradient(ellipse at 0% 50%,rgba(20,78,133,.11),transparent 30%),var(--bg);color:var(--text);line-height:1.65}
+a{color:inherit;text-decoration:none}
+.container{width:min(1120px,calc(100% - 42px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(7,11,20,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:850;letter-spacing:-.7px;font-size:1.2rem}.logo span{color:var(--blue)}
+nav{display:flex;gap:27px;align-items:center}nav a{font-size:.88rem;color:var(--muted);transition:.2s}nav a:hover{color:var(--cyan)}
+.menu{display:none;background:none;color:var(--text);border:1px solid var(--line);padding:8px 11px;border-radius:9px;font-size:1.1rem}
+.hero{min-height:690px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:55px;padding:85px 0 95px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(77,163,255,.28);background:rgba(77,163,255,.08);color:#a9d5ff;padding:7px 13px;border-radius:30px;font-size:.78rem;font-weight:700;letter-spacing:.4px}
+.dot{width:7px;height:7px;background:#58d7a5;border-radius:50%;box-shadow:0 0 13px #58d7a5}
+h1{font-size:clamp(3.1rem,7vw,5.8rem);line-height:1.02;letter-spacing:-4px;margin:25px 0 18px;font-weight:850}
+h1 .accent{background:linear-gradient(100deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:600px;color:var(--muted);font-size:1.08rem}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:11px;font-weight:750;font-size:.9rem;border:1px solid var(--line);transition:transform .2s,border-color .2s}
+.btn:hover{transform:translateY(-3px);border-color:rgba(99,230,255,.5)}
+.primary{background:linear-gradient(110deg,#247ee3,#38a6ed);border:0;color:white;box-shadow:0 10px 30px rgba(38,133,224,.22)}
+.hero-meta{display:flex;gap:23px;flex-wrap:wrap;margin-top:38px;color:var(--muted);font-size:.83rem}
+.hero-meta span{display:flex;gap:8px;align-items:center}
+.visual{position:relative;min-height:440px;display:grid;place-items:center}
+.orbit{position:absolute;width:370px;height:370px;border:1px solid rgba(77,163,255,.22);border-radius:50%;box-shadow:0 0 90px rgba(44,134,224,.08),inset 0 0 70px rgba(44,134,224,.05)}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(77,163,255,.14);border-radius:50%;inset:32px}.orbit:after{inset:72px}
+.core{width:230px;height:230px;border-radius:34px;transform:rotate(-8deg);background:linear-gradient(145deg,#142a48,#0c1525 65%);border:1px solid rgba(99,190,255,.35);box-shadow:0 25px 80px rgba(0,0,0,.45),0 0 55px rgba(42,133,224,.14);display:grid;place-items:center;position:relative;z-index:2}
+.core-inner{transform:rotate(8deg);text-align:center}.monogram{font-size:5.5rem;line-height:1;font-weight:900;letter-spacing:-8px;background:linear-gradient(140deg,#fff,var(--cyan));color:transparent;background-clip:text;-webkit-background-clip:text}
+.core small{display:block;color:#9db8d8;letter-spacing:3px;font-size:.65rem;margin-top:12px}
+.float{position:absolute;z-index:3;padding:11px 14px;background:#111d30;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);font-size:.8rem;color:#c8d9ef}
+.float b{color:var(--cyan)}.f1{top:53px;right:0}.f2{bottom:64px;left:0}.f3{bottom:5px;right:28px}
+section{padding:88px 0}.section-head{margin-bottom:34px}.kicker{color:var(--blue);font-size:.75rem;letter-spacing:2px;font-weight:800;text-transform:uppercase}.section-head h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-1.7px;margin-top:7px}.section-head p{color:var(--muted);max-width:650px;margin-top:8px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.panel{background:linear-gradient(145deg,rgba(16,27,45,.9),rgba(10,17,29,.9));border:1px solid var(--line);border-radius:18px;padding:27px;box-shadow:var(--shadow)}
+.panel h3{font-size:1.08rem;margin-bottom:12px}.panel p{color:var(--muted)}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.info{background:rgba(255,255,255,.025);border:1px solid var(--line);padding:13px;border-radius:11px}.info small{display:block;color:var(--muted);font-size:.72rem}.info strong{font-size:.9rem}
+.tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.tag{font-size:.8rem;padding:7px 12px;border-radius:8px;color:#b9d9ff;background:rgba(77,163,255,.09);border:1px solid rgba(77,163,255,.17)}
+.skills{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.skill{padding:20px 15px;text-align:center;border:1px solid var(--line);border-radius:14px;background:var(--panel);transition:.2s}.skill:hover{transform:translateY(-5px);border-color:rgba(77,163,255,.5)}.skill .symbol{font-size:1.55rem;color:var(--cyan);font-weight:850}.skill b{display:block;margin-top:8px;font-size:.9rem}.skill small{color:var(--muted);font-size:.72rem}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}
+.project{position:relative;overflow:hidden;min-height:220px}.project:before{content:"";position:absolute;width:170px;height:170px;border-radius:50%;background:rgba(48,139,230,.09);filter:blur(2px);right:-60px;top:-65px}.project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}.project-icon{width:43px;height:43px;display:grid;place-items:center;border-radius:12px;background:rgba(77,163,255,.12);color:var(--cyan);font-size:1.25rem}.project-num{font-size:.75rem;color:#7186a2}.project h3{font-size:1.13rem;margin-bottom:8px}.project p{color:var(--muted);font-size:.88rem}.project .tags{margin-top:16px}
+.achievements{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.achievement{display:flex;align-items:flex-start;gap:13px;padding:17px;background:var(--panel);border:1px solid var(--line);border-radius:13px}.medal{flex:none;width:34px;height:34px;border-radius:10px;background:rgba(77,163,255,.12);display:grid;place-items:center;color:var(--cyan)}.achievement b{font-size:.9rem;display:block}.achievement small{color:var(--muted)}
+.education{display:flex;gap:18px;align-items:flex-start}.edu-mark{width:48px;height:48px;border-radius:13px;background:rgba(77,163,255,.12);display:grid;place-items:center;color:var(--cyan);font-size:1.3rem;flex:none}.education p{color:var(--muted);font-size:.9rem}
+.contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px}.contact-links{display:grid;gap:11px}.contact-link{display:flex;align-items:center;gap:13px;padding:14px;background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:12px;transition:.2s}.contact-link:hover{border-color:rgba(99,230,255,.5);transform:translateX(3px)}.contact-link .symbol{width:34px;height:34px;border-radius:9px;background:rgba(77,163,255,.12);display:grid;place-items:center;color:var(--cyan)}.contact-link small{display:block;color:var(--muted);font-size:.72rem}.contact-link b{font-size:.86rem;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.8rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:800px){nav{display:none;position:absolute;top:74px;left:0;right:0;background:#0a1120;padding:18px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:16px}nav.open{display:flex}.menu{display:block}.hero{grid-template-columns:1fr;gap:5px;padding:76px 0 45px;min-height:auto}.visual{min-height:360px}.orbit{width:300px;height:300px}.core{width:190px;height:190px}.monogram{font-size:4.6rem}.f1{right:3%}.f2{left:2%}.f3{right:5%}.skills{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.container{width:min(100% - 30px,1120px)}section{padding:65px 0}.hero{padding-top:62px}h1{letter-spacing:-2.5px}.about-grid,.project-grid,.achievements,.contact-wrap{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}.visual{min-height:325px}.orbit{width:270px;height:270px}.core{width:170px;height:170px}.monogram{font-size:4rem}.float{font-size:.7rem;padding:9px 11px}.f1{top:28px}.f2{bottom:45px}.f3{bottom:0}.info-grid{gap:8px}.panel{padding:21px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="logo" href="#home">SABHARI<span>.</span></a>
+    <nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></nav>
+    <button class="menu" id="menu" aria-label="Toggle navigation">☰</button>
+  </div>
+</header>
+<main>
+<section class="container hero" id="home">
+  <div class="reveal">
+    <div class="eyebrow"><span class="dot"></span> OPEN TO LEARNING & BUILDING</div>
+    <h1>Hi, I'm<br><span class="accent">Sabharinath.</span></h1>
+    <p>An enthusiastic Electronics and Communication Engineering student who loves exploring new technologies and turning ideas into meaningful projects.</p>
+    <div class="actions"><a class="btn primary" href="#projects">Explore my work <span>↗</span></a><a class="btn" href="#contact">Let's connect <span>→</span></a></div>
+    <div class="hero-meta"><span>⌖ Coimbatore, Tamil Nadu</span><span>⌘ ECE Student · KPRIET</span></div>
+  </div>
+  <div class="visual reveal" aria-label="Abstract technology illustration">
+    <div class="orbit"></div><div class="core"><div class="core-inner"><div class="monogram">S.</div><small>BUILD • LEARN • CREATE</small></div></div>
+    <div class="float f1"><b>01</b> · Curious mind</div><div class="float f2"><b>ECE</b> · Electronics + Code</div><div class="float f3"><b>∞</b> Learning mindset</div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div class="section-head reveal"><div class="kicker">A little about me</div><h2>Curiosity drives <span class="accent">everything.</span></h2><p>I'm interested in the space where electronics, software and emerging technology come together.</p></div>
+    <div class="about-grid">
+      <div class="panel reveal"><h3>Who I am</h3><p>I'm Sabharinath, a friendly and enthusiastic first-year ECE student at KPRIET. I believe in staying kind, being open to new experiences and continuously exploring technology. I enjoy learning by doing, experimenting with ideas and building projects that connect the digital and physical worlds.</p><div class="tags"><span class="tag">Friendly</span><span class="tag">Enthusiastic</span><span class="tag">Curious</span><span class="tag">Kind-hearted</span></div></div>
+      <div class="panel reveal"><h3>Quick overview</h3><div class="info-grid"><div class="info"><small>EDUCATION</small><strong>ECE · 1st Year</strong></div><div class="info"><small>INSTITUTION</small><strong>KPRIET</strong></div><div class="info"><small>LOCATION</small><strong>Coimbatore, TN</strong></div><div class="info"><small>FOCUS AREAS</small><strong>AI · IoT · Web</strong></div></div><div class="tags"><span class="tag">Web Development</span><span class="tag">Artificial Intelligence</span><span class="tag">Internet of Things</span><span class="tag">Technology</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <div class="section-head reveal"><div class="kicker">What I work with</div><h2>Technical <span class="accent">toolkit.</span></h2><p>Tools and technologies I'm learning and developing my skills in.</p></div>
+    <div class="skills">
+      <div class="skill reveal"><div class="symbol">Py</div><b>Python</b><small>Programming</small></div>
+      <div class="skill reveal"><div class="symbol">Ja</div><b>Java</b><small>Programming</small></div>
+      <div class="skill reveal"><div class="symbol">5</div><b>HTML</b><small>Web structure</small></div>
+      <div class="skill reveal"><div class="symbol">#</div><b>CSS</b><small>Web styling</small></div>
+      <div class="skill reveal"><div class="symbol">⌁</div><b>Embedded Systems</b><small>Electronics</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <div class="section-head reveal"><div class="kicker">Selected work</div><h2>Ideas into <span class="accent">projects.</span></h2><p>A selection of academic, innovation and technology projects I've explored.</p></div>
+    <div class="project-grid">
+      <article class="panel project reveal"><div class="project-top"><div class="project-icon">▤</div><span class="project-num">PROJECT 01</span></div><h3>Enterprise Intelligence Platform</h3><p>A project focused on bringing enterprise information and insights together to support clearer, data-informed decisions.</p><div class="tags"><span class="tag">Intelligence</span><span class="tag">Data</span><span class="tag">Platform</span></div></article>
+      <article class="panel project reveal"><div class="project-top"><div class="project-icon">✓</div><span class="project-num">PROJECT 02</span></div><h3>SIH Fitness Habit Tracker</h3><p>A habit-tracking concept designed to help users build consistency through reminders, progress tracking, streaks and achievements.</p><div class="tags"><span class="tag">SIH</span><span class="tag">Fitness</span><span class="tag">Habit Tracking</span></div></article>
+      <article class="panel project reveal"><div class="project-top"><div class="project-icon">⚡</div><span class="project-num">PROJECT 03</span></div><h3>Footstep Power Generation</h3><p>An energy-harvesting concept that explores converting the pressure from footsteps into usable electrical energy.</p><div class="tags"><span class="tag">Energy</span><span class="tag">Electronics</span><span class="tag">Innovation</span></div></article>
+      <article class="panel project reveal"><div class="project-top"><div class="project-icon">⌁</div><span class="project-num">PROJECT 04</span></div><h3>Earthquake Sensor</h3><p>A sensor-based project exploring the detection of ground vibrations and the possibility of providing an early alert.</p><div class="tags"><span class="tag">Sensors</span><span class="tag">Embedded Systems</span><span class="tag">IoT</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="achievements">
+  <div class="container">
+    <div class="section-head reveal"><div class="kicker">Learning journey</div><h2>Achievements & <span class="accent">certifications.</span></h2><p>Hackathons, courses and workshops that have helped me expand my knowledge.</p></div>
+    <div class="achievements">
+      <div class="achievement reveal"><div class="medal">✦</div><div><b>Smart India Hackathon (SIH)</b><small>Hackathon participation</small></div></div>
+      <div class="achievement reveal"><div class="medal">✦</div><div><b>Fusion Hackathon</b><small>Hackathon participation</small></div></div>
+      <div class="achievement reveal"><div class="medal">✓</div><div><b>MATLAB Onramp</b><small>Online course</small></div></div>
+      <div class="achievement reveal"><div class="medal">✓</div><div><b>Cisco – Introduction to Cybersecurity</b><small>Course completion</small></div></div>
+      <div class="achievement reveal"><div class="medal">✓</div><div><b>AWS Cloud Practitioner</b><small>Cloud learning</small></div></div>
+      <div class="achievement reveal"><div class="medal">✓</div><div><b>EC-Council – AI Essentials</b><small>Course completion</small></div></div>
+      <div class="achievement reveal"><div class="medal">◇</div><div><b>Gitronix Workshop</b><small>Workshop participation</small></div></div>
+      <div class="achievement reveal"><div class="medal">◇</div><div><b>BE10X Workshop</b><small>Workshop participation</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="container">
+    <div class="section-head reveal"><div class="kicker">Academic background</div><h2>Where I'm <span class="accent">learning.</span></h2></div>
+    <div class="panel education reveal"><div class="edu-mark">⌂</div><div><h3>KPR Institute of Engineering and Technology (KPRIET)</h3><p>Bachelor's studies · Electronics and Communication Engineering (ECE)</p><p>First Year · Coimbatore, Tamil Nadu</p></div></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="section-head reveal"><div class="kicker">Get in touch</div><h2>Let's connect & <span class="accent">create.</span></h2><p>Have an idea, opportunity or project to discuss? Feel free to reach out.</p></div>
+    <div class="contact-wrap">
+      <div class="panel reveal"><h3>Let's start a conversation.</h3><p>I'm always interested in connecting with people, learning something new and exploring opportunities in technology.</p><div class="actions"><a class="btn primary" href="mailto:sabharinath12555@gmail.com">Email me ↗</a></div></div>
+      <div class="contact-links reveal">
+        <a class="contact-link" href="mailto:sabharinath12555@gmail.com"><span class="symbol">✉</span><span><small>EMAIL</small><b>sabharinath12555@gmail.com</b></span></a>
+        <a class="contact-link" href="https://www.linkedin.com/in/sabharinath-d-2694b9438/" target="_blank" rel="noopener"><span class="symbol">in</span><span><small>LINKEDIN</small><b>Connect professionally</b></span></a>
+        <a class="contact-link" href="https://github.com/sabharinath12555-pro" target="_blank" rel="noopener"><span class="symbol">⌘</span><span><small>GITHUB</small><b>Explore my repositories</b></span></a>
+        <a class="contact-link" href="https://www.instagram.com/sabhari._.28/" target="_blank" rel="noopener"><span class="symbol">◎</span><span><small>INSTAGRAM</small><b>Follow my journey</b></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="container footer-inner"><span>© <span id="year"></span> Sabharinath. All rights reserved.</span><span>Designed with curiosity · Built to keep learning.</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+menu.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
